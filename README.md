@@ -9,11 +9,23 @@ The goal is to support airline operations in identifying recurring bottlenecks, 
 
 ---
 
-## Team
+## 👥 Team & Contributions
 
-- Ariel 
-- Hari
-- Monica
+This project was built collaboratively by a 3-person data science team (Monica, Ariel, and Hari):
+
+- **Monica** (`@moagomezco`) — *Data preprocessing, Model testing, Repository Architecture & Presentation* 
+   - *ETL & Feature Engineering:* Cleaned raw logs and engineered schedule, route, and interval features (`01_data_cleaning.ipynb`).
+   - *Model testing:* (`04_prediction_test.ipynb`)
+   - *Presentation or results:*, (`Flight_delay_challenge.pdf`)
+- **Ariel** (`@ArielRRodrig`) — *Data Pipeline, Modeling & Visuals*
+  - *ETL & Feature Engineering:* Cleaned raw logs and engineered schedule, route, and interval features (`01_data_cleaning.ipynb`).
+  - *External Airport Data* 
+  - *Model Experimentation:* Trained, tuned, and benchmarked Ridge, Spline, and HGBRT regressors (`03_model_development.ipynb`).
+  -*Model Testing: preprocessing test data and derive predictions* (`04_prediction_test.ipynb`).
+- **Hari** (`@harirsingh25-source`)— *EDA, Route Visualizations, and Stakeholder Insights*
+   - *ETL & Feature Engineering:* Cleaned raw logs and engineered schedule, route, and interval features (`01_data_cleaning.ipynb`).
+   - *EDA & Visuals:* Built distribution, route, and temporal charts (`02_EDA.ipynb`, `assets/`).
+
 
 ---
 
@@ -332,4 +344,5 @@ For airline stakeholders, the greatest value of the model is therefore not neces
 - [Airport Volume Information](https://datacatalog.worldbank.org/search/dataset/0038117/global-airports)
 
 
+   
 ---
